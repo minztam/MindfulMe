@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindfulMe - Ứng dụng chăm sóc sức khỏe tinh thần</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body data-theme="light">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="nav-brand">
+          <i class="fas fa-heart"></i>
+          <span>MindfulMe</span>
+        </div>
+
+        <nav class="nav" id="nav-menu">
+          <a href="#home" class="nav-link active">Trang chủ</a>
+          <a href="#problem" class="nav-link">Vấn đề</a>
+          <a href="#features" class="nav-link">Tính năng</a>
+          <a href="#app-demo" class="nav-link"> App</a>
+          <a href="#testimonials" class="nav-link">Đánh giá</a>
+          <a href="#contact" class="nav-link">Liên hệ</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">
+              Chăm sóc <span class="gradient-text">sức khỏe tinh thần</span>
+              của bạn mỗi ngày
+            </h1>
+            <p class="hero-subtitle">
+              Ứng dụng toàn diện giúp bạn theo dõi cảm xúc, thiền định và xây
+              dựng thói quen tích cực cho một cuộc sống cân bằng và hạnh phúc
+              hơn.
+            </p>
+            <div class="hero-buttons">
+              <a href="#app-demo" class="btn btn-primary">
+                <i class="fas fa-play"></i>
+                Bắt đầu ngay
+              </a>
+              <a href="#features" class="btn btn-secondary"> Tìm hiểu thêm </a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Người dùng</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">4.8</span>
+                <span class="stat-label">Đánh giá</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">1M+</span>
+                <span class="stat-label">Phiên thiền</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="phone-mockup">
+              <img src="img/MindfulMe8.png" alt="MindfulMe App" />
+              <div class="floating-elements">
+                <div class="floating-element element-1">😊</div>
+                <div class="floating-element element-2">🧘‍♀️</div>
+                <div class="floating-element element-3">💚</div>
+                <div class="floating-element element-4">📊</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Bạn có đang gặp phải những vấn đề này?</h2>
+          <p class="section-subtitle">
+            Cuộc sống hiện đại mang lại nhiều thách thức cho sức khỏe tinh thần
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <div class="problem-card">
+            <div class="problem-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>Căng thẳng & Lo âu</h3>
+            <p>
+              Áp lực công việc, học tập và cuộc sống khiến bạn cảm thấy kiệt sức
+              và lo lắng thường xuyên.
+            </p>
+          </div>
+
+          <div class="problem-card">
+            <div class="problem-icon">
+              <i class="fas fa-bed"></i>
+            </div>
+            <h3>Mất ngủ</h3>
+            <p>
+              Khó ngủ, ngủ không sâu giấc, thức dậy mệt mỏi ảnh hưởng đến chất
+              lượng cuộc sống.
+            </p>
+          </div>
+
+          <div class="problem-card">
+            <div class="problem-icon">
+              <i class="fas fa-sad-tear"></i>
+            </div>
+            <h3>Cảm xúc tiêu cực</h3>
+            <p>
+              Thường xuyên cảm thấy buồn bã, chán nản, thiếu động lực và mất
+              phương hướng.
+            </p>
+          </div>
+
+          <div class="problem-card">
+            <div class="problem-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Cô đơn</h3>
+            <p>
+              Cảm giác bị cô lập, khó chia sẻ tâm tư và không có ai hiểu mình.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            Giải pháp toàn diện cho sức khỏe tinh thần
+          </h2>
+          <p class="section-subtitle">
+            MindfulMe cung cấp các công cụ khoa học để bạn chăm sóc bản thân
+            hiệu quả
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Theo dõi cảm xúc</h3>
+            <p>
+              Ghi lại tâm trạng hàng ngày với biểu đồ trực quan, giúp bạn hiểu
+              rõ hơn về bản thân.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-om"></i>
+            </div>
+            <h3>Thiền dẫn & Yoga</h3>
+            <p>
+              Bài tập thiền đa dạng với hướng dẫn âm thanh, phù hợp cho mọi
+              trình độ.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Biểu đồ tiến trình</h3>
+            <p>
+              Theo dõi sự thay đổi tích cực qua thời gian với các báo cáo chi
+              tiết.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-bell"></i>
+            </div>
+            <h3>Nhắc nhở thông minh</h3>
+            <p>
+              Lời nhắc nhẹ nhàng để duy trì thói quen chăm sóc bản thân mỗi
+              ngày.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Nhật ký cá nhân</h3>
+            <p>
+              Không gian riêng tư để ghi lại suy nghĩ, cảm xúc và hành trình
+              phát triển.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <h3>Động lực hàng ngày</h3>
+            <p>
+              Câu nói truyền cảm hứng và bài tập tích cực để bắt đầu ngày mới.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Demo Section -->
+    <section id="app-demo" class="demo-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Trải nghiệm MindfulMe ngay bây giờ</h2>
+          <p class="section-subtitle">
+            Khám phá các tính năng chính của ứng dụng
+          </p>
+        </div>
+
+        <div class="demo-tabs">
+          <button class="demo-tab active" data-tab="mood">
+            Theo dõi cảm xúc
+          </button>
+          <button class="demo-tab" data-tab="meditation">
+            Thiền định & Yoga
+          </button>
+          <button class="demo-tab" data-tab="journal">Nhật ký</button>
+          <button class="demo-tab" data-tab="chat">Chatbot</button>
+        </div>
+
+        <!-- Mood Tracking Demo -->
+        <div class="demo-content active" id="mood-demo">
+          <div class="demo-grid">
+            <div class="demo-text">
+              <h3>Ghi nhận cảm xúc hôm nay</h3>
+              <p>
+                Chọn emoji phù hợp với tâm trạng của bạn. Dữ liệu sẽ được lưu và
+                hiển thị trong biểu đồ.
+              </p>
+
+              <div class="mood-tracker">
+                <div class="mood-buttons">
+                  <button class="mood-btn" data-mood="very-happy">😄</button>
+                  <button class="mood-btn" data-mood="happy">😊</button>
+                  <button class="mood-btn" data-mood="neutral">😐</button>
+                  <button class="mood-btn" data-mood="sad">😔</button>
+                  <button class="mood-btn" data-mood="very-sad">😢</button>
+                </div>
+                <div class="mood-result" id="mood-result"></div>
+              </div>
+
+              <div class="mood-chart-container">
+                <h4>Biểu đồ cảm xúc 7 ngày qua</h4>
+                <canvas id="moodChart" width="400" height="200"></canvas>
+              </div>
+
+              <div class="mood-history">
+                <h4>Lịch sử cảm xúc</h4>
+                <div id="mood-history"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meditation Demo -->
+        <div class="demo-content" id="meditation-demo">
+          <div class="demo-grid">
+            <div class="demo-text">
+              <h3>Thiền định và thư giãn</h3>
+              <p>
+                Chọn bài thiền phù hợp và bắt đầu hành trình tìm lại sự bình
+                yên.
+              </p>
+
+              <div class="meditation-section">
+                <div class="meditation-card" id="meditation-card">
+                  <h4>Thiền thở sâu cơ bản</h4>
+                  <p>
+                    Bài tập thở sâu giúp thư giãn và giảm căng thẳng trong 5
+                    phút
+                  </p>
+                  <div class="meditation-controls">
+                    <button
+                      class="btn btn-primary"
+                      onclick="startMeditation(5)"
+                    >
+                      Bắt đầu thiền
+                    </button>
+                    <button
+                      class="btn btn-secondary"
+                      onclick="getRandomMeditation()"
+                    >
+                      Bài thiền khác
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="meditation-timer"
+                  id="meditation-timer"
+                  style="display: none"
+                >
+                  <div class="timer-display">
+                    <span id="timer-minutes">05</span>:<span id="timer-seconds"
+                      >00</span
+                    >
+                  </div>
+                  <div class="breathing-guide">
+                    <div class="breathing-circle" id="breathing-circle"></div>
+                    <p id="breathing-text">Hít vào...</p>
+                  </div>
+                  <button class="btn btn-secondary" onclick="stopMeditation()">
+                    Dừng
+                  </button>
+                </div>
+              </div>
+
+              <div class="daily-quote">
+                <h4>Quote cảm hứng hôm nay</h4>
+                <div class="quote-card" id="daily-quote">
+                  <p>
+                    "Hạnh phúc không phải là điều gì đó có sẵn. Nó đến từ hành
+                    động của chính bạn."
+                  </p>
+                  <span class="quote-author">- Dalai Lama</span>
+                </div>
+                <button class="btn btn-secondary" onclick="getNewQuote()">
+                  Quote mới
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Journal Demo -->
+        <div class="demo-content" id="journal-demo">
+          <div class="demo-grid">
+            <div class="demo-text">
+              <h3>Nhật ký cá nhân</h3>
+              <p>
+                Ghi lại suy nghĩ và cảm xúc của bạn trong không gian riêng tư.
+              </p>
+
+              <div class="journal-section">
+                <div class="journal-password">
+                  <h4>Bảo vệ nhật ký</h4>
+                  <div class="password-controls">
+                    <input
+                      type="password"
+                      id="journal-password"
+                      placeholder="Nhập mật khẩu"
+                    />
+                    <button class="btn btn-primary" onclick="setPassword()">
+                      Đặt mật khẩu
+                    </button>
+                    <button class="btn btn-secondary" onclick="unlockJournal()">
+                      Mở khóa
+                    </button>
+                  </div>
+                </div>
+
+                <div class="journal-editor">
+                  <h4>Viết nhật ký hôm nay</h4>
+                  <textarea
+                    id="journal-text"
+                    placeholder="Chia sẻ suy nghĩ của bạn..."
+                  ></textarea>
+                  <button class="btn btn-primary" onclick="saveJournal()">
+                    Lưu nhật ký
+                  </button>
+                </div>
+
+                <div class="daily-checklist">
+                  <h4>Checklist tích cực hôm nay</h4>
+                  <div class="checklist-items">
+                    <label class="checklist-item">
+                      <input type="checkbox" class="checklist-checkbox" />
+                      <span>Uống đủ nước</span>
+                    </label>
+                    <label class="checklist-item">
+                      <input type="checkbox" class="checklist-checkbox" />
+                      <span>Tập thể dục 30 phút</span>
+                    </label>
+                    <label class="checklist-item">
+                      <input type="checkbox" class="checklist-checkbox" />
+                      <span>Thiền 10 phút</span>
+                    </label>
+                    <label class="checklist-item">
+                      <input type="checkbox" class="checklist-checkbox" />
+                      <span>Gọi điện cho gia đình</span>
+                    </label>
+                    <label class="checklist-item">
+                      <input type="checkbox" class="checklist-checkbox" />
+                      <span>Đọc sách 20 phút</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="data-export">
+                  <h4>Xuất dữ liệu</h4>
+                  <button class="btn btn-secondary" onclick="exportData()">
+                    <i class="fas fa-download"></i>
+                    Tải file .txt
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chatbot Demo -->
+        <div class="demo-content" id="chat-demo">
+          <div class="demo-grid">
+            <div class="demo-text">
+              <h3>Chatbot hỗ trợ tinh thần</h3>
+              <p>
+                Trò chuyện với AI để nhận được sự động viên và hỗ trợ tâm lý.
+              </p>
+
+              <div class="chatbot-section">
+                <div class="chat-container">
+                  <div class="chat-messages" id="chat-messages">
+                    <div class="bot-message">
+                      <p>
+                        Xin chào! Tôi ở đây để lắng nghe và hỗ trợ bạn. Bạn cảm
+                        thấy thế nào hôm nay?
+                      </p>
+                    </div>
+                  </div>
+                  <div class="chat-input-container">
+                    <input
+                      type="text"
+                      id="chat-input"
+                      placeholder="Nhập tin nhắn của bạn..."
+                    />
+                    <button class="btn btn-primary" onclick="sendMessage()">
+                      <i class="fas fa-paper-plane"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Người dùng nói gì về MindfulMe</h2>
+          <p class="section-subtitle">
+            Hàng nghìn người đã cải thiện sức khỏe tinh thần với MindfulMe
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "MindfulMe đã giúp tôi hiểu rõ hơn về cảm xúc của mình. Tính
+                năng theo dõi tâm trạng rất hữu ích!"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                alt="Nguyễn Thị Lan"
+              />
+              <div>
+                <h4>Nguyễn Thị Lan</h4>
+                <span>Nhân viên văn phòng</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "Các bài thiền dẫn rất chất lượng. Tôi đã ngủ ngon hơn nhiều kể
+                từ khi sử dụng ứng dụng."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=100"
+                alt="Trần Văn Minh"
+              />
+              <div>
+                <h4>Trần Văn Minh</h4>
+                <span>Sinh viên</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "Giao diện đẹp, dễ sử dụng. Tính năng nhật ký giúp tôi suy ngẫm
+                và phát triển bản thân."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=100"
+                alt="Lê Thị Hương"
+              />
+              <div>
+                <h4>Lê Thị Hương</h4>
+                <span>Giáo viên</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Nhận tips chăm sóc sức khỏe tinh thần</h2>
+          <p>Đăng ký để nhận những lời khuyên hữu ích từ chuyên gia tâm lý</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input
+              type="email"
+              id="newsletter-email"
+              placeholder="Nhập email của bạn"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Liên hệ với chúng tôi</h2>
+          <p class="section-subtitle">Chúng tôi luôn sẵn sàng hỗ trợ bạn</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Thông tin liên hệ</h3>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <p class="contact-label">Email</p>
+                  <p class="contact-value">MindfulMe@gmail.vn</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                  <p class="contact-label">Điện thoại</p>
+                  <p class="contact-value">+84 034 5594 068</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <p class="contact-label">Địa chỉ</p>
+                  <p class="contact-value">123 Đường ABC, Quận 1, TP.HCM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="name">Họ và tên</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Nhập họ và tên"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Nhập email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Tin nhắn</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Nhập tin nhắn của bạn"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Gửi tin nhắn
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="brand">
+              <i class="fas fa-heart"></i>
+              <span>MindfulMe</span>
+            </div>
+            <p>Chăm sóc sức khỏe tinh thần, xây dựng cuộc sống hạnh phúc</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Sản phẩm</h4>
+              <a href="#">Tính năng</a>
+              <a href="#">Giá cả</a>
+              <a href="#">Tải ứng dụng</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Hỗ trợ</h4>
+              <a href="#">Trung tâm trợ giúp</a>
+              <a href="#">Liên hệ</a>
+              <a href="#">FAQ</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Công ty</h4>
+              <a href="#">Về chúng tôi</a>
+              <a href="#">Blog</a>
+              <a href="#">Tuyển dụng</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 MindfulMe. Tất cả quyền được bảo lưu.</p>
+          <div class="footer-legal">
+            <a href="#">Điều khoản sử dụng</a>
+            <a href="#">Chính sách bảo mật</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
